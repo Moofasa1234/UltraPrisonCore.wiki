@@ -44,19 +44,8 @@ public final class UltraPrisonTestEnchant extends JavaPlugin {
 
         //Firstly check if we have UltraPrisonCore loaded. Make sure to add depend: [UltraPrisonCore] into plugin.yml!
 
-        if (Bukkit.getPluginManager().getPlugin("UltraPrisonCore") == null) {
-            this.getLogger().warning("Unable to hook into UltraPrisonCore! Disabling...");
-            this.getServer().getPluginManager().disablePlugin(this);
-            return;
-        }
 
 
-        //Create our custom enchant
-        this.enchant = new TestEnchant();
 
-        //Register it
-        this.enchant.register();
-
-        //You are done. Have fun with your custom enchants! :)
 
     }
