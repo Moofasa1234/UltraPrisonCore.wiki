@@ -41,3 +41,5 @@ public final class UltraPrisonTestEnchant extends JavaPlugin {
     }
 }
 }
+
+//Firstly check if we have UltraPrisonCore loaded. Make sure to add depend: [UltraPrisonCore] into plugin.yml!
