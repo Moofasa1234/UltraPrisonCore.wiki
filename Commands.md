@@ -2,7 +2,6 @@ Commands
 [] - Required argument {} - Optional argument
 
 /prison reload - Reloads the plugin.
-
 /prison cleardb - Clear all players data of the plugin from SQL database. Use with caution.
 Auto Miner
 /autominer - Shows a remaining time of player's auto-miner
